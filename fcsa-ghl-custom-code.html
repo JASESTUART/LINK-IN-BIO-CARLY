@@ -1,0 +1,498 @@
+<!-- Better Body Academy: women's VSL page. Paste this whole file into one GHL Custom HTML/Javascript element. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@700;800&family=Bebas+Neue&family=Barlow:wght@400;500;600&display=swap">
+<style>
+#bba-vsl{--surface:#000000; --surface-raised:#121a2c; --survey:#0f1626; --ink:#ffffff; --ink-muted:#c1c6cd;
+  --line:#253049; --line-strong:#80868f; --accent:#38b6ff; --on-accent:#000000; --hover:#c1c6cd;
+  --display:"Inter","Helvetica Neue",Arial,sans-serif;
+  --condensed:"Bebas Neue",Impact,"Arial Narrow",sans-serif;
+  --body:"Barlow","Helvetica Neue",Arial,sans-serif;
+  --content:680px; --page:1200px;
+  color-scheme:dark;}
+#bba-vsl, #bba-vsl *{box-sizing:border-box}
+#bba-vsl{margin:0;background:#05070d;color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+#bba-vsl a{color:var(--accent)}
+#bba-vsl img{display:block;max-width:100%}
+#bba-vsl .band{padding-block:64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+#bba-vsl .band.raised{background:var(--surface-raised)}
+#bba-vsl .wrap{max-width:var(--page);margin:0 auto}
+#bba-vsl .narrow{max-width:var(--content);margin:0 auto}
+#bba-vsl .center{text-align:center}
+#bba-vsl h1,#bba-vsl h2,#bba-vsl h3{font-family:var(--display);font-weight:800;margin:0;text-wrap:balance}
+#bba-vsl h1{font-size:56px;line-height:60px;letter-spacing:-1.5px}
+#bba-vsl h2{font-size:44px;line-height:48px;letter-spacing:-.44px}
+#bba-vsl h3{font-size:24px;line-height:30px;letter-spacing:-.2px}
+@media (max-width:767px){
+#bba-vsl h1{font-size:40px;line-height:44px;letter-spacing:-1px}
+#bba-vsl h2{font-size:32px;line-height:36px;letter-spacing:-.32px}
+}
+#bba-vsl p{margin:0}
+#bba-vsl .hl{color:var(--accent)}
+#bba-vsl .label{font-family:var(--condensed);font-size:16px;line-height:18px;letter-spacing:1.5px;text-transform:uppercase;color:var(--ink-muted)}
+#bba-vsl .lead{font-size:19px;line-height:30px;color:var(--ink-muted)}
+#bba-vsl .stack{display:grid;gap:16px}
+#bba-vsl .stack-lg{display:grid;gap:32px}
+#bba-vsl .top{display:flex;flex-direction:column;align-items:center;gap:10px;justify-content:center;padding-block:20px;border-bottom:1px solid var(--line);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+#bba-vsl .top img{width:200px;height:auto;aspect-ratio:900/231}
+#bba-vsl .top-proof{margin:0;font-family:var(--condensed);font-size:17px;letter-spacing:1.5px;text-transform:uppercase;color:var(--ink)}
+#bba-vsl .top-proof b{color:var(--accent);font-weight:inherit}
+#bba-vsl .top-proof{color:var(--accent)}
+#bba-vsl .top-women{margin:-4px 0 0;font-size:14px;color:var(--ink)}
+#bba-vsl .top-women a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+#bba-vsl .top-women a:hover{color:var(--accent)}
+#bba-vsl .hero-h1 .hl-line{white-space:nowrap}
+#bba-vsl .top{gap:6px;padding-block:14px}
+#bba-vsl .top-proof{line-height:1.1}
+#bba-vsl .top-women{margin:0;line-height:1.2}
+#bba-vsl .hero .lead.hero-sub{max-width:940px;margin-block:-14px}
+@media (max-width:600px){
+#bba-vsl .d-br{display:none}
+}
+#bba-vsl .band.hero{padding-bottom:28px}
+#bba-vsl #apply.band{padding-top:32px;padding-bottom:32px}
+#bba-vsl p.label{color:var(--accent)}
+@media (max-width:480px){
+#bba-vsl .frame .apply iframe{margin-left:-14px;width:calc(100% + 28px) !important}
+}
+@media (max-width:600px){
+#bba-vsl .hero .lead.hero-sub{font-size:14.5px;line-height:23px;margin-inline:-8px;max-width:none}
+}
+@media (max-width:600px){
+#bba-vsl .hero-h1 .hl-line{display:inline;white-space:normal}
+#bba-vsl h1{font-size:34px;line-height:38px;letter-spacing:-.7px}
+}
+@media (max-width:480px){
+#bba-vsl .apply-head .label{font-size:14px;letter-spacing:1px}
+}
+#bba-vsl .proofbar{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;padding-block:12px;border-bottom:1px solid var(--line);font-family:var(--condensed);letter-spacing:1.2px;font-size:15px;color:var(--ink-muted);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+#bba-vsl .proofbar b{color:var(--ink);font-weight:400}
+#bba-vsl .hero{padding-block:20px 56px}
+@media (max-width:767px){
+#bba-vsl{font-size:16px}
+#bba-vsl .lead{font-size:17px;line-height:27px}
+}
+#bba-vsl .hero h1{max-width:900px;margin:0 auto}
+#bba-vsl .hero .lead{max-width:640px;margin:0 auto}
+#bba-vsl .step{font-family:var(--condensed);letter-spacing:1.5px;font-size:18px;color:var(--ink)}
+#bba-vsl .step span{color:var(--accent)}
+#bba-vsl .video{position:relative;aspect-ratio:16/9;max-width:880px;width:100%;margin:0 auto;background:var(--surface-raised);border:1px solid var(--line);border-radius:10px;display:grid;place-items:center;overflow:hidden}
+#bba-vsl .video .play{width:84px;height:84px;border-radius:50%;border:2px solid var(--ink);display:grid;place-items:center}
+#bba-vsl .video .play::after{content:"";border-left:24px solid var(--ink);border-top:15px solid transparent;border-bottom:15px solid transparent;margin-left:6px}
+#bba-vsl .video .tag{position:absolute;left:12px;top:12px;font-family:var(--condensed);letter-spacing:1.5px;font-size:14px;color:var(--ink-muted);border:1px dashed var(--line-strong);padding:3px 8px;border-radius:2px}
+#bba-vsl .video .len{position:absolute;right:12px;bottom:12px;font-family:var(--condensed);letter-spacing:1px;font-size:14px;color:var(--ink-muted)}
+#bba-vsl .video video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000}
+#bba-vsl .video .vsl-poster,#bba-vsl .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover;background:#000}
+#bba-vsl .vsl-start{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:12px;border:0;padding:0;cursor:pointer;background:rgba(5,7,13,.35);color:var(--ink);font:inherit;transition:background .2s}
+#bba-vsl .vsl-start:hover{background:rgba(5,7,13,.15)}
+#bba-vsl .vsl-start .play{background:var(--accent);border-color:var(--accent);box-shadow:0 0 40px rgba(56,182,255,.6);transition:transform .2s}
+#bba-vsl .vsl-start .play::after{border-left-color:#000}
+#bba-vsl .vsl-start:hover .play{transform:scale(1.08)}
+#bba-vsl .vsl-start .vsl-cta{font-family:var(--condensed);font-size:22px;letter-spacing:1.5px;text-transform:uppercase;text-shadow:0 2px 8px rgba(0,0,0,.8)}
+#bba-vsl .vsl-start .len{color:var(--ink);background:rgba(0,0,0,.6);padding:2px 8px;border-radius:4px}
+#bba-vsl .vsl-start[hidden]{display:none}
+@media (max-width:480px){
+#bba-vsl .vsl-start .play{width:64px;height:64px}
+#bba-vsl .vsl-start .play::after{border-left-width:18px;border-top-width:11px;border-bottom-width:11px}
+#bba-vsl .vsl-start .vsl-cta{display:none}
+}
+#bba-vsl .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 28px;border-radius:2px;background:var(--accent);color:var(--on-accent);font-family:var(--condensed);font-size:22px;letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;border:0;cursor:pointer;transition:background .12s ease-out;white-space:nowrap;max-width:100%}
+@media (max-width:480px){
+#bba-vsl .btn{font-size:18px;padding:0 16px;letter-spacing:1px}
+}
+#bba-vsl .btn:hover{background:var(--hover)}
+#bba-vsl .btn:focus-visible,#bba-vsl .opt:focus-visible,#bba-vsl .ghost:focus-visible,#bba-vsl input:focus-visible,#bba-vsl select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#bba-vsl .ghost{background:none;border:2px solid var(--line-strong);color:var(--ink);font-family:var(--condensed);font-size:18px;letter-spacing:1.5px;min-height:48px;padding:0 20px;border-radius:2px;cursor:pointer}
+#bba-vsl .small{font-size:14px;color:var(--ink-muted)}
+#bba-vsl .apply{max-width:680px;margin:0 auto;background:var(--survey);border:1px solid var(--line);border-top:2px solid var(--accent);border-radius:10px;padding:24px}
+@media (max-width:480px){
+#bba-vsl .apply{padding:18px}
+}
+#bba-vsl .apply-head{display:flex;justify-content:center;text-align:center;position:relative;z-index:1}
+#bba-vsl .frame .apply iframe{margin-top:-28px}
+#bba-vsl .apply-head .label.is-congrats{color:var(--accent)}
+#bba-vsl .bar{height:4px;background:var(--line);margin:14px 0 20px;border-radius:2px;overflow:hidden}
+#bba-vsl .bar i{display:block;height:100%;background:var(--accent);width:0;transition:width .2s ease-out}
+#bba-vsl .q{font-family:var(--display);font-weight:800;font-size:24px;line-height:30px;letter-spacing:-.24px;margin-bottom:16px}
+#bba-vsl .opts{display:grid;gap:10px}
+#bba-vsl .opt{text-align:left;width:100%;background:var(--surface);color:var(--ink);border:1px solid var(--line-strong);border-radius:2px;padding:14px 16px;font:500 17px var(--body);cursor:pointer;transition:border-color .12s ease-out}
+#bba-vsl .opt:hover{border-color:var(--ink)}
+#bba-vsl .opt[aria-pressed="true"]{border:2px solid var(--accent);padding:13px 15px}
+#bba-vsl .nav{display:flex;justify-content:space-between;align-items:center;margin-top:18px;gap:12px}
+#bba-vsl .field{display:grid;gap:6px}
+#bba-vsl .field label{font-family:var(--condensed);letter-spacing:1.5px;font-size:16px;color:var(--ink-muted)}
+#bba-vsl .field input,#bba-vsl .field select,#bba-vsl .field textarea{background:var(--surface);color:var(--ink);border:1px solid var(--line-strong);border-radius:2px;min-height:48px;padding:10px 14px;font:400 17px var(--body);width:100%}
+#bba-vsl .field textarea{min-height:96px;resize:vertical}
+#bba-vsl .check{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;font-size:13.5px;color:var(--ink-muted);line-height:1.45}
+#bba-vsl .check input{width:20px;height:20px;margin-top:2px;accent-color:var(--accent)}
+#bba-vsl .err{color:var(--ink);font-weight:600;font-size:14px;border:1px dashed var(--ink);padding:8px 10px;border-radius:2px}
+#bba-vsl .form-grid{display:grid;gap:14px}
+#bba-vsl .result{display:grid;gap:14px}
+#bba-vsl .result .big{font-family:var(--display);font-weight:800;font-size:28px;line-height:32px;letter-spacing:-.3px}
+#bba-vsl .note-ghl{font-size:12.5px;color:var(--ink-muted);border:1px dashed var(--line);padding:8px 10px;border-radius:2px}
+#bba-vsl .wall{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;grid-auto-flow:row dense}
+#bba-vsl .wall .wall-cta{grid-column:1/-1;text-align:center;padding:20px 0}
+@media (max-width:640px){
+#bba-vsl .wall{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+}
+#bba-vsl .wall figure{margin:0;background:var(--surface-raised);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+#bba-vsl .wall img{width:100%;height:auto;aspect-ratio:4/5;object-fit:contain;background:var(--surface)}
+#bba-vsl .wall figcaption{padding:8px 10px;text-align:center;font-family:var(--condensed);letter-spacing:1.2px;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:640px){
+#bba-vsl .wall figcaption{font-size:14px;padding:7px 8px}
+}
+#bba-vsl .disclaimer{font-size:13px;color:var(--ink-muted);max-width:var(--content);margin:0 auto}
+#bba-vsl .pain{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:1000px;width:100%;margin:0 auto}
+@media (max-width:760px){
+#bba-vsl .pain{grid-template-columns:1fr;gap:12px}
+}
+#bba-vsl .pain-card{display:grid;grid-template-columns:52px minmax(0,1fr);gap:18px;align-items:center;background:var(--surface-raised);border:1px solid var(--line);border-radius:10px;padding:22px}
+@media (max-width:480px){
+#bba-vsl .pain-card{grid-template-columns:44px minmax(0,1fr);gap:14px;padding:18px}
+}
+#bba-vsl .pain-card p{color:var(--ink-muted)}
+#bba-vsl .pain-card b{color:var(--ink);font-weight:600}
+#bba-vsl .ico{width:52px;height:52px;display:grid;place-items:center;border:1px solid var(--line-strong);border-radius:10px;background:var(--surface)}
+@media (max-width:480px){
+#bba-vsl .ico{width:44px;height:44px}
+}
+#bba-vsl .ico svg{width:24px;height:24px;fill:none;stroke:var(--accent);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#bba-vsl .stories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;max-width:1040px;margin:0 auto;width:100%}
+@media (max-width:860px){
+#bba-vsl .stories{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+}
+#bba-vsl .story{background:var(--surface-raised);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:grid;align-content:start}
+#bba-vsl .story video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;background:var(--surface)}
+#bba-vsl .story-body{padding:14px 16px 16px;display:grid;gap:4px}
+@media (max-width:480px){
+#bba-vsl .story-body{padding:10px 10px 12px}
+}
+#bba-vsl .story-body .who{font-family:var(--condensed);letter-spacing:1.2px;font-size:15px;color:var(--ink-muted)}
+#bba-vsl .story-body .what{font-family:var(--display);font-weight:800;font-size:19px;line-height:24px;letter-spacing:-.2px;color:var(--accent)}
+#bba-vsl .story-body p{font-size:15px;color:var(--ink-muted);line-height:1.5}
+@media (max-width:480px){
+#bba-vsl .story-body .what{font-size:16px;line-height:20px}
+#bba-vsl .story-body p{font-size:13.5px}
+}
+#bba-vsl .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+@media (max-width:860px){
+#bba-vsl .steps{grid-template-columns:1fr}
+}
+#bba-vsl .card{background:var(--surface-raised);border:1px solid var(--line);border-radius:10px;padding:24px;display:grid;gap:12px;align-content:start}
+#bba-vsl .card .num{font-family:var(--condensed);font-size:56px;line-height:48px;color:var(--accent)}
+#bba-vsl .card ul{margin:0;padding-left:18px;display:grid;gap:6px;color:var(--ink-muted);font-size:16px}
+#bba-vsl .guarantee{max-width:820px;margin:0 auto;border:2px solid var(--ink);border-radius:10px;padding:32px;display:grid;gap:18px;text-align:center}
+@media (max-width:480px){
+#bba-vsl .guarantee{padding:22px}
+}
+#bba-vsl .guarantee .stat{font-family:var(--condensed);font-size:72px;line-height:64px}
+#bba-vsl .guarantee .stat small{font-size:28px;color:var(--ink-muted)}
+#bba-vsl .terms{font-size:14px;color:var(--ink-muted)}
+#bba-vsl .inc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+@media (max-width:860px){
+#bba-vsl .inc{grid-template-columns:1fr}
+}
+#bba-vsl .inc>div{background:var(--surface-raised);padding:22px;display:grid;grid-template-columns:52px minmax(0,1fr);gap:16px;align-items:start}
+@media (max-width:480px){
+#bba-vsl .inc>div{grid-template-columns:44px minmax(0,1fr);gap:14px;padding:18px}
+}
+#bba-vsl .inc>div>span:last-child{display:grid;gap:4px}
+#bba-vsl .inc b{font-family:var(--condensed);font-weight:400;font-size:24px;line-height:26px;letter-spacing:.5px;color:var(--accent)}
+#bba-vsl .inc p{color:var(--ink-muted);font-size:16px}
+#bba-vsl .coach{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:40px;align-items:center}
+@media (max-width:760px){
+#bba-vsl .coach{grid-template-columns:1fr}
+}
+#bba-vsl .photo{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:10px}
+#bba-vsl .faq-title{font-family:var(--condensed);font-weight:400;font-size:clamp(44px,7vw,84px);line-height:.95;letter-spacing:.5px;text-transform:uppercase;text-align:center}
+#bba-vsl .faq{display:grid;gap:14px;max-width:880px;margin:0 auto;width:100%}
+#bba-vsl .faq details{background:#000;border:1.5px solid var(--accent);border-radius:12px;overflow:hidden;transition:background .15s}
+#bba-vsl .faq details:hover,#bba-vsl .faq details[open]{background:#07101c}
+#bba-vsl .faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 24px;font-family:var(--display);font-weight:800;font-size:16px;line-height:22px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink)}
+@media (max-width:480px){
+#bba-vsl .faq summary{padding:16px 18px;font-size:14px;line-height:19px}
+}
+#bba-vsl .faq summary::-webkit-details-marker{display:none}
+#bba-vsl .faq summary::after{content:"+";flex:none;font-family:var(--display);font-weight:800;font-size:22px;line-height:1;color:var(--accent)}
+#bba-vsl .faq details[open] summary::after{content:"\2212"}
+#bba-vsl .faq details p{color:var(--ink-muted);margin:0 24px;padding:16px 0 20px;border-top:1px solid var(--line)}
+@media (max-width:480px){
+#bba-vsl .faq details p{margin:0 18px;padding:14px 0 16px}
+}
+#bba-vsl .bg-fade{background:linear-gradient(180deg,#05070d 0%,#0a1020 100%)}
+#bba-vsl .bg-fade-up{background:linear-gradient(180deg,#0a1020 0%,#05070d 100%)}
+#bba-vsl .bg-navy{background:#0d1526}
+#bba-vsl .bg-black{background:#0a0a0a}
+#bba-vsl .bg-glow{background:radial-gradient(circle at 50% 0%,rgba(56,182,255,.18),transparent 60%),linear-gradient(180deg,#05070d 0%,#0a1020 100%)}
+#bba-vsl .hero{position:relative;overflow:hidden;isolation:isolate}
+#bba-vsl .hero::before{content:"";position:absolute;z-index:-1;top:-12%;left:50%;width:900px;height:900px;max-width:160vw;transform:translateX(-50%);border-radius:50%;background:rgba(56,182,255,.16);filter:blur(140px);pointer-events:none}
+#bba-vsl .hero::after{content:"";position:absolute;z-index:-1;bottom:-25%;right:5%;width:520px;height:520px;max-width:120vw;border-radius:50%;background:rgba(59,130,246,.10);filter:blur(120px);pointer-events:none}
+#bba-vsl .frame{max-width:880px;width:100%;margin:0 auto;border:4px solid var(--accent);border-radius:16px;overflow:hidden;background:#000;box-shadow:0 0 0 1px rgba(56,182,255,.25),0 24px 90px -16px rgba(56,182,255,.55)}
+#bba-vsl .frame-head{display:flex;align-items:center;justify-content:center;gap:12px;background:var(--accent);color:#000;padding:14px 18px;font-family:var(--display);font-weight:800;font-size:clamp(13px,2.3vw,18px);line-height:1.3;letter-spacing:.06em;text-transform:uppercase;text-align:center}
+#bba-vsl .frame-head .tri{flex:none;width:0;height:0;border-left:12px solid #000;border-top:7px solid transparent;border-bottom:7px solid transparent}
+#bba-vsl .frame .video{border:0;border-radius:0;max-width:none;background:#0b111d}
+#bba-vsl .frame.apply-frame{max-width:720px;background:var(--survey)}
+#bba-vsl .frame .apply{max-width:none;border:0;border-radius:0;background:none;padding:26px}
+@media (max-width:480px){
+#bba-vsl .frame{border-width:3px;border-radius:12px}
+#bba-vsl .frame-head{padding:12px 12px;gap:9px}
+#bba-vsl .frame .apply{padding:18px}
+#bba-vsl .apply-frame .frame-head{white-space:nowrap;padding:12px 8px;gap:7px;letter-spacing:.03em;font-size:min(13px,calc((100vw - 75px) / 24))}
+}
+#bba-vsl .btn{box-shadow:0 8px 32px rgba(56,182,255,.35);transition:background .12s ease-out,box-shadow .12s ease-out,transform .12s ease-out}
+#bba-vsl .btn:hover{background:var(--accent);filter:brightness(1.1);transform:translateY(-2px);box-shadow:0 12px 44px rgba(56,182,255,.55)}
+#bba-vsl .ba-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;max-width:1100px;width:100%;margin:0 auto}
+@media (max-width:900px){
+#bba-vsl .ba-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}
+}
+#bba-vsl .ba-card{display:grid;gap:10px;align-content:start}
+#bba-vsl .ba-slider{position:relative;width:100%;aspect-ratio:540/1074;border-radius:12px;overflow:hidden;background:#111;border:1px solid rgba(255,255,255,.08);cursor:ew-resize;user-select:none;-webkit-user-select:none;touch-action:pan-y;--pos:50%}
+#bba-vsl .ba-slider img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;-webkit-user-drag:none}
+#bba-vsl .ba-slider .ba-before{clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+#bba-vsl .ba-line{position:absolute;top:0;bottom:0;left:var(--pos);width:2px;background:#fff;transform:translateX(-50%);pointer-events:none}
+#bba-vsl .ba-handle{position:absolute;top:50%;left:var(--pos);width:40px;height:40px;border-radius:50%;background:#fff;transform:translate(-50%,-50%);display:grid;place-items:center;box-shadow:0 2px 12px rgba(0,0,0,.5);pointer-events:none}
+#bba-vsl .ba-handle svg{width:20px;height:20px;fill:none;stroke:#000;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+#bba-vsl .ba-tag{position:absolute;top:12px;font-family:var(--display);font-weight:800;font-size:10px;letter-spacing:.12em;text-transform:uppercase;padding:4px 9px;border-radius:4px;pointer-events:none}
+#bba-vsl .ba-tag.b{left:12px;background:rgba(0,0,0,.45);color:#fff;border:1px solid rgba(255,255,255,.25)}
+#bba-vsl .ba-tag.a{right:12px;background:var(--accent);color:#000}
+#bba-vsl .ba-slider:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+#bba-vsl .ba-name{text-align:center;font-family:var(--condensed);letter-spacing:1.2px;font-size:16px;color:var(--ink-muted)}
+#bba-vsl .ba-stats{display:grid;grid-template-columns:1fr 1fr;border:1px solid rgba(255,255,255,.08);border-radius:10px;overflow:hidden}
+#bba-vsl .ba-stats>div{padding:12px 6px;text-align:center}
+#bba-vsl .ba-stats>div+div{border-left:1px solid rgba(255,255,255,.08)}
+#bba-vsl .ba-num{font-family:var(--display);font-weight:800;font-size:20px;line-height:1;margin-bottom:4px}
+#bba-vsl .ba-lab{font-size:11px;color:rgba(255,255,255,.5);letter-spacing:.05em}
+@media (max-width:480px){
+#bba-vsl .ba-num{font-size:17px}
+#bba-vsl .ba-lab{font-size:10px}
+#bba-vsl .ba-tag{top:6px;font-size:8px;padding:2px 6px}
+#bba-vsl .ba-tag.b{left:6px}
+#bba-vsl .ba-tag.a{right:6px}
+#bba-vsl .ba-handle{width:32px;height:32px}
+}
+#bba-vsl .g-wrap{max-width:900px;margin:0 auto;display:grid;gap:22px;text-align:center}
+#bba-vsl .eyebrow{font-family:var(--display);font-weight:800;font-size:14px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+#bba-vsl .g-title{font-family:var(--condensed);font-weight:400;font-size:clamp(46px,7.5vw,92px);line-height:.95;letter-spacing:.5px;text-transform:uppercase}
+#bba-vsl .g-box{border:3px solid var(--accent);border-radius:18px;background:#05070d;padding:34px 30px;display:grid;gap:22px;box-shadow:0 0 60px -10px rgba(56,182,255,.35)}
+@media (max-width:480px){
+#bba-vsl .g-box{padding:24px 16px;border-radius:14px}
+}
+#bba-vsl .g-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media (max-width:760px){
+#bba-vsl .g-steps{grid-template-columns:1fr}
+}
+#bba-vsl .g-step{background:#111a2b;border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:18px 16px;display:grid;gap:6px;text-align:left}
+#bba-vsl .g-step .n{font-family:var(--condensed);font-size:34px;line-height:30px;color:var(--accent)}
+#bba-vsl .g-step b{font-family:var(--display);font-weight:800;font-size:16px;line-height:21px;text-transform:uppercase;letter-spacing:.02em}
+#bba-vsl .g-step p{font-size:15px;color:var(--ink-muted);line-height:1.45}
+#bba-vsl .g-big{font-family:var(--condensed);font-size:clamp(34px,5.4vw,60px);line-height:1;color:var(--accent);text-transform:uppercase}
+#bba-vsl .g-dots{font-family:var(--display);font-weight:800;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+#bba-vsl .feature{display:grid;grid-template-columns:96px minmax(0,1fr);gap:26px;align-items:center;background:#111;border:1px solid #2a2a2a;border-radius:18px;padding:30px 34px;margin-top:8px}
+@media (max-width:640px){
+#bba-vsl .feature{grid-template-columns:1fr;gap:16px;padding:24px 20px;text-align:left}
+}
+#bba-vsl .feature .disc{width:96px;height:96px;border-radius:50%;background:var(--accent);display:grid;place-items:center;box-shadow:0 0 40px rgba(56,182,255,.45)}
+@media (max-width:640px){
+#bba-vsl .feature .disc{width:72px;height:72px}
+}
+#bba-vsl .feature .disc svg{width:44px;height:44px;fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#bba-vsl .feature h3{font-family:var(--condensed);font-weight:400;font-size:clamp(30px,4vw,40px);line-height:1;letter-spacing:.5px;color:var(--accent);text-transform:uppercase;margin-bottom:10px}
+#bba-vsl .feature p{color:var(--ink-muted)}
+#bba-vsl .feature p+p{margin-top:10px}
+#bba-vsl .page-footer{padding:20px max(16px,env(safe-area-inset-right,0px)) 32px max(16px,env(safe-area-inset-left,0px));border-top:1px solid rgba(59,130,246,.12);background:#05070d}
+#bba-vsl .page-footer p{margin:0}
+#bba-vsl .page-footer .copyright{color:#64748b;font-size:14px;letter-spacing:.05em;text-align:center;margin-top:8px}
+#bba-vsl .page-footer .disclaimer{color:#475569;font-size:12px;letter-spacing:.02em;text-align:center;max-width:840px;line-height:1.6;margin:8px auto 0}
+#bba-vsl .page-footer .disclaimer a{color:#64748b;text-decoration:underline}
+#bba-vsl .page-footer .disclaimer a:hover{color:#94a3b8}
+@media (prefers-reduced-motion:reduce){
+#bba-vsl, #bba-vsl *{transition:none!important}
+}
+#bba-vsl{display:block;width:100%;margin:0;text-align:left}
+#bba-vsl .survey-slot{min-height:120px;display:grid;place-items:center;border:1px dashed var(--line-strong);border-radius:2px;color:var(--ink-muted);font-size:15px;padding:16px;text-align:center}
+</style>
+<div id="bba-vsl">
+
+<header class="top"><img data-asset="logo" alt="Better Body Academy" width="200" height="51"><p class="top-proof">4000+ transformations and counting</p><p class="top-women">(If you're a man, <a href="https://bba.betterbodyacademy.com/mcsa">CLICK HERE</a>)</p></header>
+
+<main>
+<section class="band hero">
+  <div class="wrap stack-lg center">
+    <h1 class="hero-h1"><span class="hl-line">Lose 10 to 20kg</span> <span class="hl hl-line">with a family-friendly plan</span> <span class="hl-line">after 40</span></h1>
+    <p class="lead hero-sub">Without restricting food, living in the gym or cooking separate meals for yourself.<br class="d-br"> Built for women over 40 who've spent years looking after everyone but themselves.</p>
+    <div class="frame">
+      <div class="frame-head"><span class="tri" aria-hidden="true"></span><span>Step 1 - Watch video with sound on</span></div>
+      <div class="video">
+        <img class="vsl-poster" data-asset="vsl-carly-women-cover" alt="Carly Stuart, head coach at Better Body Academy">
+        <button class="vsl-start" type="button" aria-label="Play the video">
+          <span class="play" aria-hidden="true"></span>
+          <span class="vsl-cta">Click to watch</span>
+          <span class="len">8:46</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band bg-fade" id="apply">
+  <div class="frame apply-frame">
+    <div class="frame-head"><span class="tri" aria-hidden="true"></span><span>Step 2 - Answer honestly - takes 2 mins</span></div>
+  <div class="apply">
+    <div class="apply-head"><span class="label">If you're a good fit, we'll book the call</span></div>
+    <!-- GHL SURVEY EMBED: "ADS SURVEY - CARLY (WOMEN)". Edits made in GHL show up here automatically. -->
+    <iframe src="https://api.leadconnectorhq.com/widget/survey/PDHJJoNsbpQ425FJT5qT" style="border:none;width:100%;color-scheme:normal;" scrolling="no" id="PDHJJoNsbpQ425FJT5qT" title="survey" data-cookie-consent="true" data-cookie-consent-provider="auto"></iframe>
+    <script src="https://link.msgsndr.com/js/form_embed.js"></script>
+    <!-- END GHL SURVEY EMBED -->
+  </div>
+  </div>
+</section>
+
+<section class="band bg-fade-up">
+  <div class="wrap stack-lg">
+    <div class="stack center narrow">
+      <p class="label">How it works</p>
+      <h2>Three things, in the right order</h2>
+      <p class="lead">No dumb diets. No workout plans nobody can keep up. Just the basics done well, every week, with a coach holding you to it.</p>
+    </div>
+    <div class="steps">
+      <article class="card">
+        <span class="num">01</span>
+        <h3>Get the food right first</h3>
+        <p>Nutrition is the needle mover. We build a simple plan around the food you already eat, with fewer options so there's less to think about.</p>
+        <ul><li>Cut back, don't cut out. The glass of wine with friends stays.</li><li>Family dinners stay on the table. No separate cooking.</li><li>No meal plan you'll quit in a fortnight.</li></ul>
+      </article>
+      <article class="card">
+        <span class="num">02</span>
+        <h3>Move more, then train properly</h3>
+        <p>Walking comes first because it's free and you can do it anywhere. Then we teach you to train instead of just exercise.</p>
+        <ul><li>Add a little to last week, every week.</li><li>Form and control before heavy weight.</li><li>Build the muscle that keeps the fat off.</li></ul>
+      </article>
+      <article class="card">
+        <span class="num">03</span>
+        <h3>Accountability that won't let you drift</h3>
+        <p>The women who transform aren't the smartest or the most motivated. They're the ones who stay accountable long enough to do the work.</p>
+        <ul><li>Your own coach and regular check-ins.</li><li>Group coaching calls every week.</li><li>If you go quiet, we come and get you.</li></ul>
+      </article>
+    </div>
+    <p class="center lead">The goal is independence - You'll know the framework well enough to run it without us.</p>
+    <div class="center"><a class="btn" href="#apply">Book your Transform Call</a></div>
+  </div>
+</section>
+
+<section class="band bg-fade">
+  <div class="wrap stack-lg">
+    <div class="stack center narrow">
+      <p class="label">What you get</p>
+      <h2>Everything you need to drop the weight and keep it off</h2>
+    </div>
+    <div class="inc">
+      <div><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span><span><b>Your own coach</b><p>A real coach who knows your week, your history and your goals, and adjusts the plan as life happens.</p></span></div>
+      <div><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 7v10M18 7v10M3 10v4M21 10v4M6 12h12"/></svg></span><span><b>Training and nutrition</b><p>Built around your schedule, your kitchen and the time you actually have.</p></span></div>
+      <div><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 3h6v3H9z"/><path d="m9 13 2 2 4-4"/></svg></span><span><b>Check-ins</b><p>What gets measured gets managed. You report in, we review it and tell you what to change.</p></span></div>
+      <div><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m16 10 6-3v10l-6-3"/></svg></span><span><b>Group coaching calls</b><p>Bring your question, get it answered and hear how other women are solving the same problems.</p></span></div>
+      <div><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0"/><path d="M16 4a4 4 0 0 1 0 8"/><path d="M22 21a6 6 0 0 0-4-5.6"/></svg></span><span><b>Private women's community</b><p>A group of women on the same mission. Share the load, post your wins and stay switched on.</p></span></div>
+      <div><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span><b>Retreats</b><p>Clients train together in person. We've run retreats all around the world.</p></span></div>
+    </div>
+    <div class="feature">
+      <span class="disc" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 9 12 4 2 9l10 5 10-5z"/><path d="M6 11v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/><path d="M22 9v6"/></svg></span>
+      <div>
+        <h3>The last program you ever pay for</h3>
+        <p>We don't just tell you what to do. We teach you why it works. At the start your coach owns the framework. Week by week it becomes yours: how to set up your food, how to train, how to handle a bad week, a holiday or a big weekend without losing the plot.</p>
+        <p>By the end you'll know exactly how to eat, train and live to keep the weight off, and you'll make your own calls without anyone holding your hand. No more starting over every January. No more programs.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band bg-navy">
+  <div class="wrap coach">
+    <img class="photo" data-asset="carly" alt="Carly Stuart, head coach at Better Body Academy" width="800" height="1000">
+    <div class="stack">
+      <p class="label">Your head coach</p>
+      <h2>G'day, I'm Carly</h2>
+      <p class="lead" style="color:var(--ink)">I help women over 40 lose the weight and feel like themselves again.</p>
+      <p>I'm one of the owners of Better Body Academy and I coach our women's program.</p>
+      <p>Most of the women I work with have spent years putting everyone else first. You don't need another diet. You need a simple plan that fits your life and someone in your corner making sure you follow it.</p>
+      <p>Our mission at Better Body Academy is to change one million lives without dumb diets or programs nobody can stick to. I'd love you to be one of them.</p>
+      <div class="center" style="margin-top:8px"><a class="btn" href="#apply">Book your Transform Call</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="band bg-fade">
+  <div class="wrap stack-lg">
+    <h2 class="faq-title">Frequently asked questions</h2>
+    <div class="faq">
+      <details><summary>I'm in perimenopause or menopause. Will this still work?</summary><p>Yes. Most of the women we coach are over 40, and plenty are in perimenopause or menopause. Your plan is built around where your body is now, with strength training at the centre, because building and keeping muscle matters more after 40. Menopause comes up on our women's coaching calls all the time, so you're never working it out on your own.</p></details>
+      <details><summary>How much does it cost?</summary><p>We cover that on your call once we know where you're at and what you need. There's no point quoting you for something that doesn't fit. Payment plans are available.</p></details>
+      <details><summary>How quickly will I see changes?</summary><p>Most women who nail the basics notice changes within two to four weeks. Less alcohol, more walking, less takeaway, more protein and veg. You don't need perfect to get started.</p></details>
+      <details><summary>Do I have to give up wine?</summary><p>No. Cut back, don't cut out. If a program needs you to cut out everything you enjoy, you'll hit your goal weight and be miserable. We build the occasional glass of wine in.</p></details>
+      <details><summary>I'm flat out. I don't have time for this.</summary><p>It's not a timing issue, it's a priority issue. There's never a perfect time. Some of our best clients started when life was at its busiest, because that's when they needed it most.</p></details>
+      <details><summary>I've tried everything. Why would this be different?</summary><p>Most women don't need more information. They need someone to make it simple and hold them to it. That's the difference between knowing what to do and actually doing it.</p></details>
+      <details><summary>Should I lose some weight before I start?</summary><p>That's like trying to get fit before going to the place built to make you fit. Start where you are. Nobody starts confident. Confidence comes after you take action.</p></details>
+      <details><summary>What if it doesn't work for me?</summary><p>Then you're covered. Do the minimum we ask, and if you get no meaningful result, you get your program fees back plus $500 for your time.</p></details>
+      <details><summary>Where are you based?</summary><p>Coaching is online, so it works wherever you are. We've got clients transforming in more than 20 countries.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band bg-glow">
+  <div class="narrow stack-lg center">
+    <h2>Ready to sort this out properly?</h2>
+    <p class="lead">Two minutes, a few quick questions. If you're a good fit, you'll book your free Transform Call straight after.</p>
+    <div class="center"><a class="btn" href="#apply">Book your Transform Call</a></div>
+    <p class="small">Only apply if you're ready to do the work.</p>
+  </div>
+</section>
+</main>
+
+<footer class="page-footer">
+  <p class="copyright">Copyright 2026 Better Body Academy.</p>
+  <p class="disclaimer"><a href="https://www.betterbodyacademy.com/terms" target="_blank" rel="noopener">Terms</a> | <a href="https://www.betterbodyacademy.com/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a></p>
+  <p class="disclaimer" style="font-weight:800">IMPORTANT: RESULTS DISCLAIMER</p>
+  <p class="disclaimer">Results shown above are of clients who followed their program, attended coaching calls, and completed their check-ins as assigned.</p>
+  <p class="disclaimer">Better Body Academy is a health, fitness, and nutrition coaching company. We do not sell a weight-loss product, supplement, or medical treatment. We believe that with the right training, nutrition, and coaching structure, individuals can make meaningful changes to their body composition and health, but we do not guarantee you will achieve any specific result.</p>
+  <p class="disclaimer">Testimonials and depictions are the real experiences of individual clients who have purchased and completed our coaching programs. Results vary and are not typical. They depend on individual effort, consistency, adherence to the program, and factors outside our control, including but not limited to starting weight, medical history, and lifestyle. Many clients do not complete the program, do not fully apply what they learn, or apply it inconsistently, which affects their outcomes.</p>
+  <p class="disclaimer">This site is not a part of the YouTube, Google, Bing, Meta, Facebook, or Instagram website. This site is NOT endorsed by YouTube, Google, Bing, or Meta in any way. FACEBOOK and INSTAGRAM are trademarks of META Platforms, Inc. YOUTUBE is a trademark of GOOGLE Inc. BING is a trademark of MICROSOFT Inc.</p>
+</footer>
+
+</div>
+<script>
+(function(){
+  /* GHL MEDIA LINKS: upload each file to the GHL media library, then replace the path
+     on the right with that file's GHL URL. Keep the quotes and commas. */
+  const ASSETS={
+    "logo": "https://assets.cdn.filesafe.space/tZeRkQmpkCnvijoGCKi3/media/6ae57b20736386d0dc8f8fec.png",
+    "carly": "https://assets.cdn.filesafe.space/tZeRkQmpkCnvijoGCKi3/media/6ae96fb2d542268bb4577358.jpg",
+    "vsl-carly-women-cover": "https://i.vimeocdn.com/video/2225463549-21ab71c12b246aa0e657b2ea8e833265772fc94ccc10620a168c7314e5a23d5b-d_1280?region=us"
+  };
+  const A=k=>ASSETS[k]||'';
+  document.querySelectorAll('#bba-vsl [data-asset]').forEach(el=>{el.src=A(el.dataset.asset);});
+  document.querySelectorAll('#bba-vsl video[data-video]').forEach(v=>{v.poster=A(v.dataset.poster);v.src=A(v.dataset.video);});
+  /* VSL: cover with a big play button; the Vimeo player loads on click and starts with sound. */
+  (function(){
+    const b=document.querySelector('.vsl-start'); if(!b) return;
+    const box=b.parentElement;
+    const VIMEO='https://player.vimeo.com/video/1246145137?h=e1e1c9dc9d&autoplay=1&title=0&byline=0&portrait=0&badge=0';
+    b.addEventListener('click',()=>{
+      const f=document.createElement('iframe');
+      f.src=VIMEO; f.allow='autoplay; fullscreen; picture-in-picture'; f.allowFullscreen=true; f.title='Better Body Academy: watch this video';
+      box.appendChild(f); b.hidden=true;
+      const p=box.querySelector('.vsl-poster'); if(p) setTimeout(()=>p.remove(),1500);
+    });
+  })();
+
+  /* Survey congrats (19 Nov 2026): the GHL survey's Footer HTML script posts {bba:'survey-congrats',on:true}
+     when a qualified lead reaches its contact slide. Swap the line above the survey to the congrats line, and back. */
+  (function(){
+    const lab=document.querySelector('.apply-head .label'); if(!lab) return;
+    const DEF=lab.textContent, YES="Congratulations! You're a good fit for our program";
+    window.addEventListener('message',e=>{
+      const d=e.data; if(!d||d.bba!=='survey-congrats') return;
+      if(!/^https:\/\/([a-z0-9-]+\.)*(leadconnectorhq|msgsndr)\.com$/.test(e.origin)) return;
+      lab.textContent=d.on?YES:DEF; lab.classList.toggle('is-congrats',!!d.on);
+    });
+  })();
+
+})();
+</script>
